@@ -1,0 +1,20 @@
+﻿@model IEnumerable<PortfolioProject>
+
+@foreach(var project in Model)
+{
+    <article>
+        <h3>@project.Title</h3>
+        <p>@project.Description</p>
+    </article>
+}
+<!--
+<article>
+    <h3>Password Generator</h3>
+    <p>A small web app that creates secure random passwords.</p>
+</article>
+
+<article>
+    <h3>Portfolio Website</h3>
+    <p>A minimal portfolio built with Pico and HTMX.</p>
+</article>
+-->

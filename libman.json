@@ -1,0 +1,14 @@
+{
+  "version": "3.0",
+  "defaultProvider": "cdnjs",
+  "libraries": [
+    {
+      "library": "picocss@2.1.1",
+      "destination": "wwwroot/lib/picocss/"
+    },
+    {
+      "library": "htmx@2.0.7",
+      "destination": "wwwroot/lib/htmx/"
+    }
+  ]
+}
